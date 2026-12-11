@@ -1,6 +1,6 @@
 module github.com/jeffevertse/soundtouch-device
 
-go 1.26.11
+go 1.26.12
 
 require github.com/gesellix/bose-soundtouch v0.112.0
 
